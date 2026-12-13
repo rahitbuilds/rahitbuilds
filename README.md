@@ -1,163 +1,67 @@
-Hi there! I'm Rahit Mondal 
+![GitSkins Animated Hero](https://www.gitskins.com/api/section/hero?username=rahitbuilds&theme=github-dark&style=aura)
 
-<div align="center">
+![GitSkins Animated Stack](https://www.gitskins.com/api/section/stack?username=rahitbuilds&theme=github-dark&style=aura)
 
-# 👋 Hi, I'm Rahit Mondal
+![GitSkins Animated Projects](https://www.gitskins.com/api/section/projects?username=rahitbuilds&theme=github-dark&style=aura&avatar=https%3A%2F%2Fwww.gitskins.com%2Fapi%2Favatar%3Fusername%3Drahitbuilds%26theme%3Dgithub-dark%26family%3Doriginal%26originalVariant%3D1)
 
-### Aspiring Software Developer | Second-Year CSE Student
+![GitSkins Animated Heatmap](https://www.gitskins.com/api/section/heatmap?username=rahitbuilds&theme=github-dark&style=aura)
 
-<p>
-<img src="[https://komarev.com/ghpvc/?username=rahitbuilds&label=Profile%20Views&color=00C9A7&style=for-the-badge](https://komarev.com/ghpvc/?username=rahitbuilds\&label=Profile%20Views\&color=00C9A7\&style=for-the-badge)" alt="Profile Views"/>
-</p>
+![GitSkins Animated Social Row](https://www.gitskins.com/api/section/social?username=rahitbuilds&theme=github-dark&style=aura)
 
-<p>
-  <a href="[https://github.com/rahitbuilds](https://github.com/rahitbuilds)">
-  <img src="[https://img.shields.io/github/followers/rahitbuilds?style=for-the-badge&logo=github&color=00C9A7](https://img.shields.io/github/followers/rahitbuilds?style=for-the-badge\&logo=github\&color=00C9A7)" alt="Followers"/>
- </a>
-<a href="[https://github.com/rahitbuilds?tab=repositories](https://github.com/rahitbuilds?tab=repositories)">
-<img src="[https://img.shields.io/badge/Public%20Repositories-Explore-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/Public%20Repositories-Explore-181717?style=for-the-badge\&logo=github)" alt="Repositories"/>
-</a>
-</p>
+# 💫 About Me:
 
-</div>
+Aspiring Software Developer | Second-Year CSE Student | Full Stack Development Enthusiast
 
----
+- 🎓 Computer Science Engineering Student.
+- 💻 Interested in Full Stack Development and Backend Development.
+- 🤖 Exploring Robotics and Artificial Intelligence.
+- 🔭 Working on [CyberShield AI](https://github.com/Hackathon-korboo/CyberShield-AI-Scam-Analyzer-Module).
+- 🚀 Building projects and continuously learning new technologies.
+- 🤝 Interested in collaborating on exciting projects.
 
-## 👨‍💻 About Me
+## 🌐 Socials:
 
-- 🎓 Second-Year Computer Science Engineering Student.
-- 💻 Full Stack Developer passionate about building useful applications.
-- 🔭 Currently working on [CyberShield AI](https://github.com/Hackathon-korboo/CyberShield-AI-Scam-Analyzer-Module).
-- 🌱 Currently exploring **Robotics, AI and emerging technologies**.
-- 👯 Looking to collaborate on [pc_ai](https://github.com/rahitbuilds/pc_ai).
-- 💬 Ask me about **Full Stack Development**.
-- ⚡ I enjoy learning new technologies and turning ideas into projects.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rahit-mondal2007)
+[![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?logo=github&logoColor=white)](https://github.com/rahitbuilds)
+[![CodeChef](https://img.shields.io/badge/CodeChef-%235B4638.svg?logo=codechef&logoColor=white)](https://www.codechef.com/users/rohit_422007)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rohitmondal4220071@gmail.com)
 
----
+# 💻 Tech Stack:
 
-## 🚀 Featured Projects
+![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 
-<table>
-<tr>
-<td width="50%" valign="top">
+![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-%23FFCA28.svg?style=for-the-badge&logo=firebase&logoColor=black)
 
-### 🛡️ CyberShield AI
+![Arduino](https://img.shields.io/badge/Arduino-%2300979D.svg?style=for-the-badge&logo=arduino&logoColor=white)
+![Git](https://img.shields.io/badge/Git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white)
 
-An AI-powered scam analysis project.
+# 📊 GitHub Stats:
 
-- AI-based scam analysis
-- Security-focused application
-- Collaborative hackathon project
+![](https://github-readme-stats.shion.dev/api?username=rahitbuilds&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
 
-[View Project](https://github.com/Hackathon-korboo/CyberShield-AI-Scam-Analyzer-Module)
+![](https://streak-stats.demolab.com/?user=rahitbuilds&theme=dark&hide_border=false)
 
-</td>
-<td width="50%" valign="top">
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=rahitbuilds&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-### 🤖 pc_ai
+### ✍️ Random Dev Quote
 
-An ongoing personal project.
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-- Project development
-- Open to collaboration
-- Exploring AI-related development
+### 🔝 Top Contributed Repo
 
-[View Project](https://github.com/rahitbuilds/pc_ai)
-
-</td>
-</tr>
-</table>
+![](https://github-contributor-stats.vercel.app/api?username=rahitbuilds&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
 
-## 🛠️ Languages and Tools
+[![](https://komarev.com/ghpvc/?username=rahitbuilds&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<div align="center">
-
-### Programming Languages
-
-<p>
-<img src="[https://skillicons.dev/icons?i=c,cpp,java,python,js,ts](https://skillicons.dev/icons?i=c,cpp,java,python,js,ts)" alt="Programming Languages"/>
-</p>
-
-### Web Development
-
-<p>
-  <img src="[https://skillicons.dev/icons?i=html,css,js,ts,mongodb,mysql,firebase](https://skillicons.dev/icons?i=html,css,js,ts,mongodb,mysql,firebase)" alt="Web Development"/>
-</p>
-
-### Tools and Technologies
-
-<p>
-  <img src="[https://skillicons.dev/icons?i=git,github,vscode,arduino](https://skillicons.dev/icons?i=git,github,vscode,arduino)" alt="Tools and Technologies"/>
-</p>
-
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-### GitHub Statistics
-
-<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=rahitbuilds&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=rahitbuilds\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics"/>
-
-<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rahitbuilds&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=rahitbuilds\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages"/>
-
-### ⭐ Contribution Summary
-
-<img width="90%" src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rahitbuilds&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rahitbuilds\&theme=tokyonight)" alt="GitHub Profile Summary"/>
-
-### 🔥 Contribution Streak
-
-<img width="70%" src="[https://streak-stats.demolab.com?user=rahitbuilds&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=rahitbuilds\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
-
-### 📈 Contribution and Commit Activity
-
-<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=rahitbuilds&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=rahitbuilds\&theme=tokyo-night\&hide_border=true\&area=true)" alt="Contribution Activity Graph"/>
-
-</div>
-
----
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="[https://github-profile-trophy.vercel.app/?username=rahitbuilds&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=4](https://github-profile-trophy.vercel.app/?username=rahitbuilds\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=10\&column=4)" alt="GitHub Trophies"/>
-
-</div>
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-<a href="[https://linkedin.com/in/rahit-mondal2007](https://linkedin.com/in/rahit-mondal2007)">
-&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-</a>
-
-<a href="[https://www.codechef.com/users/rohit_422007](https://www.codechef.com/users/rohit_422007)">
-&#x20; \<img src="[https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge\&logo=codechef\&logoColor=white)" alt="CodeChef"/>
-</a>
-
-<a href="[https://github.com/rahitbuilds](https://github.com/rahitbuilds)">   <img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/> </a>
-
-<a href="mailto\:rohitmondal4220071\@gmail.com">   <img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail"/> </a>
-
-</div>
-
----
-
-<div align="center">
-
-### 💭 Developer's Mindset
-
-*"Code. Learn. Build. Repeat."*
-
-<img src="[https://capsule-render.vercel.app/api?type=waving&color=00C9A7&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=00C9A7\&height=100\&section=footer)" width="100%" alt="Footer"/>
-
-</div>
